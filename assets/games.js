@@ -36,4 +36,5 @@ export const GAMES = [
   ['grub-and-glory', 'Grub & Glory', 'Fight down six cellar floors for better cutlery.', '#4a3560', 'koala', { acc: 'helmet' }, 'action'],
   ['wobble-rally', 'Wobble Rally', 'Twenty-four animals, three rounds, one winner.', '#ff5d8f', 'duck', { acc: 'crown' }, 'race action'],
   ['toybox-clash', 'Toybox Clash', 'Play toy cards, knock down the towers.', '#c2502a', 'bear', { acc: 'crown' }, 'puzzle action'],
+  ['tail-lights', 'Tail Lights', 'Borrow a car, run errands, dodge the patrol.', '#ff7a3d', 'cat', { acc: 'cap' }, 'action race'],
 ];
