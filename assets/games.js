@@ -37,4 +37,5 @@ export const GAMES = [
   ['wobble-rally', 'Wobble Rally', 'Twenty-four animals, three rounds, one winner.', '#ff5d8f', 'duck', { acc: 'crown' }, 'race action'],
   ['toybox-clash', 'Toybox Clash', 'Play toy cards, knock down the towers.', '#c2502a', 'bear', { acc: 'crown' }, 'puzzle action'],
   ['tail-lights', 'Tail Lights', 'Borrow a car, run errands, dodge the patrol.', '#ff7a3d', 'cat', { acc: 'cap' }, 'action race'],
+  ['same-old-tuesday', 'Same Old Tuesday', 'The day keeps restarting. Work out why.', '#6a5a8f', 'duck', { acc: 'cap' }, 'puzzle chill'],
 ];
