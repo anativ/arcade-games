@@ -16,4 +16,11 @@ export const GAMES = [
   ['harbor-hop', 'Harbor Hop', 'Draw routes to bring every boat home.', '#2bb3c0', 'frog', { acc: 'cap', accCol: '#2c3150' }, 'puzzle chill'],
   ['ghost-gallery', 'Ghost Gallery', 'Catch ghosts in the light of a torch.', '#33264f', 'dog', { acc: 'cap', accCol: '#2ec4b6' }, 'action'],
   ['cork-and-feather', 'Cork and Feather', 'Long shots at runaway balloons in the wind.', '#4aa8d8', 'owl', { acc: 'bandana' }, 'action chill'],
+  ['flock-party', 'Flock Party', 'Bark sheep across the field to trim the long grass.', '#8fc35a', 'dog', { acc: 'bandana' }, 'puzzle chill'],
+  ['stow-away', 'Stow Away', 'Ten trips, one suitcase, too many socks.', '#ffb48a', 'penguin', { acc: 'cap', accCol: '#e4472f' }, 'puzzle chill'],
+  ['octo-inbox', 'Octo Inbox', 'Answer hotel guests before the plans change.', '#7a3fb0', 'octo', { acc: 'headset' }, 'puzzle'],
+  ['midnight-diner', 'Midnight Diner', 'A ghost chef cooks for hungry monsters.', '#31466f', 'ghost', { acc: 'chef' }, 'action'],
+  ['picnic-panic', 'Picnic Panic', 'Save the party from sprinklers, sun and geese.', '#9fd66b', 'rabbit', { acc: 'crown' }, 'puzzle'],
+  ['carrot-watch', 'Carrot Watch', 'Tower defence where you can peek at tomorrow.', '#e8963a', 'rabbit', {}, 'puzzle'],
+  ['liars-soup', 'Liar’s Soup', 'A bluffing card game over a risky pot.', '#8a3348', 'fox', { acc: 'chef' }, 'puzzle chill'],
 ];
