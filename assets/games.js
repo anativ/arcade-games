@@ -23,4 +23,12 @@ export const GAMES = [
   ['picnic-panic', 'Picnic Panic', 'Save the party from sprinklers, sun and geese.', '#9fd66b', 'rabbit', { acc: 'crown' }, 'puzzle'],
   ['carrot-watch', 'Carrot Watch', 'Tower defence where you can peek at tomorrow.', '#e8963a', 'rabbit', {}, 'puzzle'],
   ['liars-soup', 'Liar’s Soup', 'A bluffing card game over a risky pot.', '#8a3348', 'fox', { acc: 'chef' }, 'puzzle chill'],
+  ['dojo-critters', 'Dojo Critters', 'A one-on-one fighter with six polite animals.', '#ff8a5c', 'fox', { acc: 'bandana' }, 'action two'],
+  ['back-alley-bears', 'Back Alley Bears', 'A street brawl over stolen honey, for one or two.', '#c75a6b', 'bear', { acc: 'cap' }, 'action two'],
+  ['shell-yeah', 'Shell Yeah', 'Run, jump, fire peas and hide in your shell.', '#4fb8d9', 'turtle', { acc: 'bandana' }, 'action'],
+  ['sandglass-thief', 'Sandglass Thief', 'A palace of traps, and a glass that rewinds time.', '#6b4a9a', 'cat', { acc: 'mask' }, 'action puzzle'],
+  ['crumbs-after-midnight', 'Crumbs After Midnight', 'A very small mouse, a very awake cat.', '#4a4478', 'mouse', {}, 'action puzzle'],
+  ['lucky-lemons', 'Lucky Lemons', 'A fruit machine with pretend coins.', '#1c8a67', 'fox', { acc: 'bow' }, 'chill'],
+  ['knight-shift', 'Knight Shift', 'Chess moves against garden pests. New game daily.', '#2f5d50', 'cat', { acc: 'helmet' }, 'puzzle chill'],
+  ['postcard-detective', 'Postcard Detective', 'Read the clues, find the place on the map.', '#7a5a8f', 'raccoon', { acc: 'shades' }, 'puzzle chill'],
 ];

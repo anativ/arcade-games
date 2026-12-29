@@ -1,0 +1,6 @@
+// Player movement and trap timing, with no drawing, so rooms can be checked by a program.
+const damp = (a, b, k, dt) => b + (a - b) * Math.exp(-k * dt); export const VJ = 760;
+export const spikeUp = (w, x) => { const t = (w + (x % 2) * .0) % 2.4; return t < 1.3 ? 0 : t < 1.45 ? (t - 1.3) / .15 : t < 2.2 ? 1 : 1 - (t - 2.2) / .2; };
+export const blade = (w, x, y) => { const a = Math.sin(w * 2.1 + x * .004) * 1.02, L = 285; return [x + Math.sin(a) * L, y + Math.cos(a) * L]; };
+export function phys(p, inp, dt, solid, move, T) { p.jumped = p.climbed = false; p.vx = damp(p.vx, inp.x * 270, p.ground ? 13 : 7, dt); if (inp.x) p.d = inp.x; p.co = p.ground ? .1 : p.co - dt; p.jb = inp.j ? .12 : p.jb - dt; if (p.jb > 0 && p.co > 0) { p.vy = -VJ; p.co = p.jb = 0; p.jumped = true; } if (!inp.jh && p.vy < -300) p.vy = -300; p.vy = Math.min(p.vy + 1950 * dt, 1000); p.drop = inp.d; move(p, dt, solid, T);
+  if (inp.x && p.wall === inp.x && !p.ground && p.vy > -260) { const tx = Math.floor((p.x + (inp.x > 0 ? p.w + 6 : -6)) / T), ty = Math.floor((p.y + 20) / T); if (solid(tx, ty) === 1 && !solid(tx, ty - 1) && p.y + p.h > ty * T && p.y < ty * T + 34) { p.vy = -430; p.climbed = true; } } return p; }
