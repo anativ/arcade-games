@@ -1,4 +1,9 @@
 // One row per finished game: id, title, one line, colour, mascot, mascot options, tags
 export const GAMES = [
   ['barnstorm-critters', 'Barnstorm Critters', 'Dogfights for one to eight pilots on one keyboard.', '#ff8f5a', 'fox', { acc: 'aviator', mood: 'mad' }, 'action two'],
+  ['one-lantern', 'One Lantern', 'Two friends share one light on the walk home.', '#33557f', 'mouse', { mood: 'wow' }, 'action two'],
+  ['owl-post', 'Owl Post', 'Flap between chimneys and collect the letters.', '#5a4b9c', 'owl', { acc: 'cap', accCol: '#3a6ea5' }, 'action'],
+  ['bongo-bear', 'Bongo Bear', 'Drum on the beat. Do not drum on the bees.', '#ff7e5f', 'bear', { acc: 'shades' }, 'chill'],
+  ['jelly-jam', 'Jelly Jam', 'Match wobbly jellies to fill eight jars.', '#ff9ec4', 'pig', { acc: 'chef' }, 'puzzle'],
+  ['spooky-pairs', 'Spooky Pairs', 'Memory cards in a house that keeps moving them.', '#5c2f72', 'ghost', { acc: 'tophat' }, 'puzzle two'],
 ];
