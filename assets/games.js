@@ -11,4 +11,9 @@ export const GAMES = [
   ['jungle-dash', 'Jungle Dash', 'Outrun a boulder. Glide on a leaf.', '#7bc8a4', 'tiger', { acc: 'cowboy' }, 'action'],
   ['go-kart-zoo', 'Go-Kart Zoo', 'Race eight animals and change tyres for the next lap.', '#3fa7d6', 'lion', { acc: 'helmet' }, 'race two'],
   ['moon-putt', 'Moon Putt', 'Nine holes of golf with strange gravity.', '#5b4b8a', 'alien', {}, 'chill two'],
+  ['tin-tanks', 'Tin Tanks', 'A toy tank duel in mud and dust, solo or for two.', '#c9873f', 'frog', { acc: 'helmet' }, 'action two'],
+  ['toadstool-siege', 'Toadstool Siege', 'Launch small knights at badly built forts.', '#7ad0c4', 'turtle', { acc: 'helmet', accCol: '#8f97a8' }, 'action puzzle'],
+  ['harbor-hop', 'Harbor Hop', 'Draw routes to bring every boat home.', '#2bb3c0', 'frog', { acc: 'cap', accCol: '#2c3150' }, 'puzzle chill'],
+  ['ghost-gallery', 'Ghost Gallery', 'Catch ghosts in the light of a torch.', '#33264f', 'dog', { acc: 'cap', accCol: '#2ec4b6' }, 'action'],
+  ['cork-and-feather', 'Cork and Feather', 'Long shots at runaway balloons in the wind.', '#4aa8d8', 'owl', { acc: 'bandana' }, 'action chill'],
 ];
