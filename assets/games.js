@@ -31,4 +31,9 @@ export const GAMES = [
   ['lucky-lemons', 'Lucky Lemons', 'A fruit machine with pretend coins.', '#1c8a67', 'fox', { acc: 'bow' }, 'chill'],
   ['knight-shift', 'Knight Shift', 'Chess moves against garden pests. New game daily.', '#2f5d50', 'cat', { acc: 'helmet' }, 'puzzle chill'],
   ['postcard-detective', 'Postcard Detective', 'Read the clues, find the place on the map.', '#7a5a8f', 'raccoon', { acc: 'shades' }, 'puzzle chill'],
+  ['gloop-station', 'Gloop Station', 'Mop the space station clean, deck by deck.', '#3b3f7a', 'octo', { acc: 'helmet' }, 'action'],
+  ['soak-off', 'Soak-Off', 'A water pistol duel at high noon.', '#e0963a', 'tiger', { acc: 'cap' }, 'action two'],
+  ['grub-and-glory', 'Grub & Glory', 'Fight down six cellar floors for better cutlery.', '#4a3560', 'koala', { acc: 'helmet' }, 'action'],
+  ['wobble-rally', 'Wobble Rally', 'Twenty-four animals, three rounds, one winner.', '#ff5d8f', 'duck', { acc: 'crown' }, 'race action'],
+  ['toybox-clash', 'Toybox Clash', 'Play toy cards, knock down the towers.', '#c2502a', 'bear', { acc: 'crown' }, 'puzzle action'],
 ];
