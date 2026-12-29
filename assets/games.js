@@ -9,4 +9,6 @@ export const GAMES = [
   ['comet-courier', 'Comet Courier', 'Thread a flying saucer through rings in space.', '#5c2a8a', 'robot', {}, 'action race'],
   ['rail-rascal', 'Rail Rascal', 'Three tracks, many trams, one sack of bottle caps.', '#ef6f6c', 'raccoon', { acc: 'bandana', accCol: '#2ec4b6' }, 'action'],
   ['jungle-dash', 'Jungle Dash', 'Outrun a boulder. Glide on a leaf.', '#7bc8a4', 'tiger', { acc: 'cowboy' }, 'action'],
+  ['go-kart-zoo', 'Go-Kart Zoo', 'Race eight animals and change tyres for the next lap.', '#3fa7d6', 'lion', { acc: 'helmet' }, 'race two'],
+  ['moon-putt', 'Moon Putt', 'Nine holes of golf with strange gravity.', '#5b4b8a', 'alien', {}, 'chill two'],
 ];
