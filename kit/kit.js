@@ -111,6 +111,7 @@ export function critter(c, kind, x, y, r, o = {}) {
   if (kind === 'raccoon') { for (const s of [-1, 1]) O(s * 22, -3, 21, 14, '#3a3f4f', s * .35, null); O(0, 22, 20, 14, b, 0, null); }
   if (kind === 'owl') for (const s of [-1, 1]) C(s * 19, -6, 22, b);
   if (kind === 'penguin') { for (const s of [-1, 1]) O(s * 17, 2, 21, 27, b, 0, null); O(0, 22, 30, 17, b, 0, null); }
+  if (o.back) { acc(c, o.acc, o.accCol, W); c.restore(); return; }
   // eyes
   const ex = kind === 'frog' ? 26 : kind === 'octo' || kind === 'alien' ? 18 : kind === 'owl' ? 19 : 18, ey = kind === 'frog' ? -37 : kind === 'robot' ? -9 : -7, light = kind === 'robot';
   for (const s of [-1, 1]) { const X = s * ex + lk * 5;
